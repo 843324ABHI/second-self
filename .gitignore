@@ -1,42 +1,22 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.so
-*.egg
-*.egg-info/
-dist/
-build/
-.eggs/
-
-# Virtual Environment
-.venv/
-venv/
-env/
-ENV/
-
-# Environment Variables
+# ── Secrets ───────────────────────────────────────────────────────────
 .env
 
-# IDE
+# ── Personal data (never commit raw notes publicly) ───────────────────
+raw/
+wiki/
+embeddings/
+
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ── IDE ───────────────────────────────────────────────────────────────
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# ── OS ────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
-
-# Project-specific
-raw/*.md
-wiki/*.md
-graph.json
-embeddings/
-*.pkl
-*.faiss
-
-# Logs
-*.log
-logs/
