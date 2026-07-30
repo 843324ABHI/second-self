@@ -1,0 +1,7 @@
+# pyrefly.toml — Pyrefly static analysis configuration
+# Tells Pyrefly to use the project's virtual environment interpreter
+# so it finds all installed packages (rich, groq, click, etc.)
+
+[python]
+# Point to the venv Python so Pyrefly reads the correct site-packages
+python_interpreter = ".venv/Scripts/python.exe"
